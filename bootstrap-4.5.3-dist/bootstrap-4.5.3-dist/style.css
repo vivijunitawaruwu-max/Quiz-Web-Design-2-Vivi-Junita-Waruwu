@@ -1,0 +1,17 @@
+:root {
+    --navy : #13294b;
+    --gold : #f2a93b;
+}
+
+.navbar-brand-icon {color: var(--gold);}
+.navbar-link-page { position: relative;}
+.navbar-link-page::after {
+    content: '';
+    position: absolute; left: 8px; right: 8px; bottom: 0;
+    height: 2px; background: var(--gold);
+    transform: scale(0); transform-origin: left;
+    transition: transfrom .25s ease;
+}
+.nav-link-page.active::after { transform: scale(1);}
+.nav-link-page.hover::after { transform: scale(1);}
+    
